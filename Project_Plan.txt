@@ -1,0 +1,20 @@
+
+PMO OFFICE - PROJECT PLAN
+
+1. Project Objective:
+   Centralized project tracking and collaboration.
+
+2. Team:
+   Project Management Office.
+
+3. Activities:
+   - Track project progress.
+   - Maintain inventory records.
+   - Coordinate with distributed teams.
+   - Update project documentation.
+
+4. Repository:
+   GitHub PMO-Office.
+
+5. Status:
+   In Progress.
